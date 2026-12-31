@@ -8,4 +8,4 @@
 
 **Failure handling.** AWS calls have timeouts and limited retries. If the guardrail, endpoint or Bedrock fails, the output is invalid or the classifier score is below 0.40, the complaint goes to manual review. If the guardrail cannot run, no text is sent onward.
 
-**Rollback.** Deploy the previous approved model package ARN again with the same workflow. Updates can also run blue/green with a CloudWatch latency alarm that restores the old endpoint configuration automatically. Verify by checking the endpoint is InService, invoking it and confirming that modelVersion is the previous release.
+**Rollback.** Deploy the previous approved model package ARN again with the same workflow. Verify by checking the endpoint is InService, invoking it and confirming that modelVersion is the previous release. The workflow also has an optional blue/green drill where a CloudWatch latency alarm restores the old endpoint configuration. It is off in normal deployments and was not run for this submission, because only one model version has been released.
