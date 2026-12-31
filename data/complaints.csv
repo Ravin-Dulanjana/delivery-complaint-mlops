@@ -1,0 +1,161 @@
+text,label
+Two cases of chicken were missing from today's delivery,short_shipment
+We ordered ten boxes of pasta but only eight arrived,short_shipment
+Half of our frozen items were not on the truck,short_shipment
+The olive oil was listed on the invoice but never delivered,short_shipment
+Only part of the order reached our kitchen,short_shipment
+One pallet is missing from the shipment,short_shipment
+The driver left without unloading the last three cartons,short_shipment
+We are short five bags of flour,short_shipment
+Cheese wheels we ordered did not come with the rest,short_shipment
+Quantity received is less than the quantity ordered,short_shipment
+Our delivery is incomplete again this week,short_shipment
+Six trays of eggs were expected and we got four,short_shipment
+The tomatoes were not included in the drop,short_shipment
+Several line items are missing from the order,short_shipment
+We received fewer bottles of vinegar than requested,short_shipment
+The entire dairy section of the order is absent,short_shipment
+Count at receiving shows two crates less,short_shipment
+Butter did not show up with today's truck,short_shipment
+An item marked as shipped is not in any box,short_shipment
+We only got one of the three sacks of rice,short_shipment
+The seafood order was partially filled,short_shipment
+Missing cartons of napkins from the delivery,short_shipment
+The truck brought less stock than we paid to receive,short_shipment
+Nothing from the second page of our order arrived,short_shipment
+The box arrived crushed and the jars are broken,damaged_goods
+Several cans were badly dented on arrival,damaged_goods
+The pallet wrap was torn and cartons had fallen,damaged_goods
+Olive oil leaked all over the other items,damaged_goods
+Glass bottles were shattered inside the case,damaged_goods
+The packaging was ripped open when it reached us,damaged_goods
+A sack of flour had split and spilled in the truck,damaged_goods
+Egg trays were smashed during transport,damaged_goods
+The carton was soaked and fell apart,damaged_goods
+Lids were cracked on the sauce containers,damaged_goods
+The frozen boxes were torn and squashed,damaged_goods
+A forklift seems to have punctured one case,damaged_goods
+Vacuum seals were broken on the ham,damaged_goods
+Containers were broken and product spilled,damaged_goods
+The outer box was caved in from stacking,damaged_goods
+Half the wine bottles were cracked,damaged_goods
+The bags of rice had holes in them,damaged_goods
+Crates were thrown around and the contents are bruised and broken,damaged_goods
+The tubs arrived with split sides,damaged_goods
+Damaged packaging on three cartons of pasta,damaged_goods
+The case was dropped and everything inside is broken,damaged_goods
+Broken glass was found mixed in the shipment,damaged_goods
+Cans are bent and two are leaking,damaged_goods
+The parcel looks like it was run over,damaged_goods
+The lettuce was wilted and brown,quality
+The chicken smelled off when we opened it,quality
+Cheese had mould on it well before the expiry date,quality
+The fish was not fresh,quality
+Vegetables arrived warm and soft,quality
+The frozen peas had thawed and refrozen,quality
+Milk was already sour,quality
+The bread was stale and hard,quality
+Tomatoes were overripe and mushy,quality
+The meat colour looked grey and unsafe to serve,quality
+Products were past their best before date,quality
+The mozzarella tasted strange,quality
+Berries had fungus on the bottom layer,quality
+The ice cream was melted and grainy,quality
+Temperature of the chilled goods was too high,quality
+The prosciutto was slimy,quality
+Quality of the basil is very poor this time,quality
+We found insects in the flour,quality
+The avocados were rotten inside,quality
+The cream had curdled,quality
+Seafood had a strong bad smell,quality
+The product expires tomorrow which is not acceptable,quality
+Flavour of the sauce is not the usual standard,quality
+"The fruit was bruised, sour and not fit to use",quality
+We were charged twice for the same order,billing
+The invoice shows a higher price than quoted,billing
+Our credit note has not been applied,billing
+The discount we agreed is missing from the bill,billing
+Tax was calculated incorrectly on the invoice,billing
+We were billed for an order we cancelled,billing
+Please send a corrected invoice,billing
+The statement shows a payment we already settled,billing
+The delivery fee should not have been charged,billing
+The unit price on the invoice is wrong,billing
+We have not received the refund that was promised,billing
+The same invoice number appears twice on our account,billing
+Our payment is not reflected in the balance,billing
+We were overcharged for the cheese order,billing
+The bill lists the wrong purchase order number,billing
+Late payment fee was added although we paid on time,billing
+The total does not match the sum of the items,billing
+The promotion price was not used on our bill,billing
+Please explain the extra surcharge,billing
+Our account was debited more than expected,billing
+The invoice was sent to the wrong company name,billing
+We need a refund for the duplicate payment,billing
+The currency on the invoice is incorrect,billing
+The price increased on the bill without notice,billing
+Items are missing from our delivery,short_shipment
+We received less than we ordered,short_shipment
+Three cartons never arrived with the order,short_shipment
+The delivery was short by several cases,short_shipment
+"Count is wrong, two boxes are missing",short_shipment
+Ordered twelve and received nine,short_shipment
+"The shipment is incomplete, onions are missing",short_shipment
+Missing quantity on the chicken order,short_shipment
+Not all the cases we ordered were delivered,short_shipment
+One item was left off the truck,short_shipment
+We are short on milk cartons today,short_shipment
+The order arrived with fewer packs than listed,short_shipment
+Where are the other five boxes we ordered,short_shipment
+Sugar was missing from the delivery,short_shipment
+Only half the quantity was delivered,short_shipment
+Two products did not arrive at all,short_shipment
+The goods arrived damaged,damaged_goods
+Boxes were crushed in the truck,damaged_goods
+Bottles broke and leaked during delivery,damaged_goods
+The case is torn and the cans are dented,damaged_goods
+Jars arrived cracked,damaged_goods
+Broken packaging and spilled product,damaged_goods
+The cartons were squashed flat,damaged_goods
+A leaking container ruined the other boxes,damaged_goods
+The bags were ripped and flour spilled,damaged_goods
+Pallet fell over and crushed the goods,damaged_goods
+Smashed eggs all over the carton,damaged_goods
+The lid was broken and sauce leaked out,damaged_goods
+Damaged cases were handed over by the driver,damaged_goods
+The tins are dented and punctured,damaged_goods
+Glass broke inside the box,damaged_goods
+The package was torn open and crushed,damaged_goods
+The food was spoiled when it arrived,quality
+Meat smells bad and is not fresh,quality
+Vegetables were rotten,quality
+There is mould on the bread,quality
+The product was expired,quality
+Chilled items arrived warm,quality
+The frozen goods were thawed,quality
+"Poor quality tomatoes, too soft to use",quality
+The fish smells sour,quality
+Cheese tastes off,quality
+Fruit is overripe and mushy,quality
+The lettuce is brown and wilted,quality
+Milk had gone bad before the expiry date,quality
+The chicken looks discoloured and unsafe,quality
+Stale product with a strange taste,quality
+Found a foreign object in the food,quality
+The invoice amount is wrong,billing
+We were charged for items at the wrong price,billing
+Please refund the extra charge,billing
+Our account shows a double payment,billing
+The bill does not include the agreed discount,billing
+We need a credit note for the overcharge,billing
+The invoice has incorrect tax,billing
+Payment was taken twice from our card,billing
+The statement balance is wrong,billing
+We were billed the old price,billing
+An unknown fee appears on the invoice,billing
+Please correct the billing details,billing
+The charge does not match our purchase order,billing
+We paid but still received a payment reminder,billing
+The invoice was not sent to our accounts team,billing
+The refund amount is less than expected,billing
